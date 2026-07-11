@@ -1,0 +1,17 @@
+# Device identity - certificates and private keys are NEVER committed
+gateway/device-identity/
+device-cert.pem
+device-pkey.pem
+iotcDeviceConfig.json
+
+# Build outputs (prebuilt hex is provided under node/firmware/hex/)
+node/firmware/ble_node.X/build/
+node/firmware/ble_node.X/dist/
+node/firmware/ble_node.X/nbproject/private/
+node/firmware/ble_node.X/nbproject/Makefile-*
+node/firmware/ble_node.X/nbproject/*.mk
+node/firmware/ble_node.X/nbproject/*.bash
+node/firmware/ble_node.X/*.mc3.bak*
+
+__pycache__/
+*.pyc
